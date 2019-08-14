@@ -1,5 +1,8 @@
 **1. WSRender: A Workspace Analysis and Visualization Toolbox for Robotic Manipulator Design and Verification**
 
+Corresponding Author email: d.zhang17@imperial.ac.uk
+
+**Vancouver Citation**
 Zhang D, Cursi F, Yang GZ. WSRender: A Workspace Analysis and Visualization Toolbox for Robotic Manipulator Design and Verification. IEEE Robotics and Automation Letters. 2019 Jul 22;4(4):3836-43.
 
 **Bitex Citation:**
@@ -15,6 +18,10 @@ Zhang D, Cursi F, Yang GZ. WSRender: A Workspace Analysis and Visualization Tool
 }
 
 **2. Design and Verification of A Portable Master Manipulator Based on an Effective Workspace Analysis Framework**
+
+**Vancouver Citation**
 Zhang D, Liu J, Zhang L, Yang GZ. Design and Verification of A Portable Master Manipulator Based on an Effective Workspace Analysis Framework
+
+Corresponding Author email: d.zhang17@imperial.ac.uk
 
 This paper will be presented in 2019 IROS.
